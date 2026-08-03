@@ -72,7 +72,7 @@ especially in the IoT and embedded systems space.
 
 <p>
   📧 sabarishwaran0606@gmail.com &nbsp;|&nbsp;
-  📱 +91 9361365157 &nbsp;|&nbsp;
+   
   🔗 <a href="https://www.linkedin.com/in/sabarishwara">LinkedIn</a>
 </p>
 
